@@ -1110,3 +1110,596 @@ ul {
         animation: slideInLeft 0.7s ease-out;
     }
 }
+
+/* Home page layout refinements */
+.index-pg .hero:not(.project-hero) {
+    height: auto;
+    min-height: min(100svh, 780px);
+    padding: 7rem 1.5rem 3rem;
+}
+
+.index-pg .hero-card {
+    width: 100%;
+    max-width: 1200px;
+    gap: clamp(2rem, 5vw, 4rem);
+    margin: 0 auto;
+    padding: clamp(2rem, 6vw, 5rem);
+}
+
+.index-pg .hero-content {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+}
+
+.index-pg .hero-content .cta-a {
+    display: inline-flex;
+    vertical-align: middle;
+}
+
+.index-pg .hero-content .cta-button-2,
+.index-pg .hero-content .cta-button-c {
+    margin: 0.4rem;
+    padding: 1rem 1.5rem;
+}
+
+.index-pg .hero-content > a:not(.cta-a) {
+    display: inline-flex;
+    align-items: center;
+    margin: 0.4rem;
+    vertical-align: middle;
+}
+
+.index-pg .hero-content h2 {
+    font-size: clamp(2.25rem, 4.5vw, 4rem);
+    line-height: 1.15;
+}
+
+.index-pg .hero-card > div:last-child {
+    flex: 1;
+    min-width: 0;
+}
+
+.index-pg .hero-img {
+    width: 100%;
+    min-width: 0;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.index-pg .about .container {
+    align-items: center;
+    gap: clamp(2rem, 6vw, 5rem);
+    padding: 6rem 20px;
+}
+
+.index-pg .about-content {
+    max-width: 48%;
+    padding-top: 0;
+}
+
+.index-pg .about-content h2 {
+    margin: 0 0 1rem;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    line-height: 1.15;
+}
+
+.index-pg .btn-3 {
+    margin-left: 0;
+}
+
+.index-pg .img-content {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    align-content: center;
+}
+
+.index-pg .img-content img {
+    position: static;
+    width: 100%;
+    max-width: none;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.index-pg .img-content .about-img1 {
+    grid-row: span 2;
+    height: 100%;
+    min-height: 390px;
+}
+
+.index-pg .team {
+    padding: 4rem 0;
+}
+
+.index-pg .team-title {
+    margin-bottom: 1.5rem;
+}
+
+.index-pg .project-hero {
+    height: auto;
+    min-height: 0;
+    margin: 4rem 0;
+    padding: 1rem 1.5rem;
+}
+
+.index-pg .project-hero .container {
+    width: 100%;
+}
+
+.index-pg .project-hero .card {
+    display: block;
+    width: 100%;
+    padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.index-pg .project-header {
+    padding: 0 0 2rem;
+}
+
+.index-pg .project-header h2 {
+    margin-bottom: 1rem;
+    color: var(--white);
+    font-size: clamp(2.25rem, 4vw, 3rem);
+}
+
+.index-pg .project-header p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: var(--white);
+    font-size: 1.1rem;
+}
+
+.index-pg .project-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(180px, 0.6fr);
+    align-items: center;
+    gap: 1.5rem 2rem;
+    margin: 0;
+    padding: clamp(1.25rem, 4vw, 3rem);
+    border-radius: 10px;
+    background: #18045bda;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.index-pg .project-intro h3 {
+    margin: 0 0 0.75rem;
+    color: var(--white);
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    text-align: left;
+}
+
+.index-pg .project-feature p {
+    margin: 0;
+    color: var(--white);
+    font-size: 1.05rem;
+}
+
+.index-pg .project-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.index-pg .project-logo img {
+    width: min(100%, 260px);
+    border-radius: 20px;
+}
+
+.index-pg .project-details {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 900px) {
+    .index-pg .nav-text {
+        display: block !important;
+        color: white !important;
+        background: transparent !important;
+    }
+
+    .index-pg .header.scrolled .nav-text {
+        color: black !important;
+    }
+
+    .index-pg .logo h1 {
+        font-size: 1.35rem;
+    }
+
+    .index-pg .nav-links {
+        display: none;
+        position: absolute;
+        top: calc(100% - 1px);
+        right: 1rem;
+        left: 1rem;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 0.5rem 1rem;
+        border-radius: 0 0 14px 14px;
+        background: #10182c;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+    }
+
+    .index-pg .nav-links.is-open {
+        display: flex;
+    }
+
+    .index-pg .nav-links li {
+        padding: 0.65rem 0;
+    }
+
+    .index-pg .nav-links .nav-link-j {
+        width: 100%;
+        padding: 0.75rem 1rem;
+    }
+
+    .index-pg .header.scrolled .nav-links {
+        background: white;
+    }
+
+    .index-pg .hamburger {
+        gap: 4px;
+        padding: 0.5rem;
+    }
+
+    .index-pg .hamburger span {
+        width: 25px;
+        height: 3px;
+        margin: 0;
+        border-radius: 2px;
+        background: white;
+    }
+
+    .index-pg .header.scrolled .hamburger span {
+        background: #10182c;
+    }
+
+    .index-pg .hero:not(.project-hero) {
+        min-height: 0;
+        padding: 6rem 1rem 2rem;
+    }
+
+    .index-pg .hero-card {
+        flex-direction: column;
+        padding: clamp(1.5rem, 6vw, 3rem);
+    }
+
+    .index-pg .hero-content {
+        text-align: center;
+    }
+
+    .index-pg .hero-content h2 {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+
+    .index-pg .hero-img {
+        width: min(100%, 520px);
+        margin: 0 auto;
+    }
+
+    .index-pg .about .container {
+        padding: 4rem 1rem;
+    }
+
+    .index-pg .about-content {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .index-pg .about-content p {
+        text-align: center;
+    }
+
+    .index-pg .img-content {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .index-pg .hero-content h2 {
+        font-size: clamp(1.9rem, 9vw, 2.5rem);
+    }
+
+    .index-pg .hero-content p {
+        font-size: 1rem;
+    }
+
+    .index-pg .cta-button-2,
+    .index-pg .cta-button-c {
+        margin: 0.5rem 0.25rem;
+        padding: 0.9rem 1.1rem;
+    }
+
+    .index-pg .about .container {
+        gap: 2rem;
+    }
+
+    .index-pg .img-content {
+        gap: 0.75rem;
+    }
+
+    .index-pg .img-content img {
+        height: 140px;
+    }
+
+    .index-pg .img-content .about-img1 {
+        min-height: 290px;
+    }
+
+    .index-pg .project-hero {
+        margin: 2rem 0;
+        padding: 1rem;
+    }
+
+    .index-pg .project-feature {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .index-pg .project-logo {
+        grid-row: 2;
+    }
+
+    .index-pg .project-logo img {
+        width: min(70%, 220px);
+    }
+
+    .index-pg .project-details {
+        grid-column: auto;
+    }
+
+    .index-pg .footer-bottom {
+        display: grid;
+        gap: 0.5rem;
+    }
+}
+
+/* Cohesive visual styling for the home page */
+.index-pg {
+    --page-ink: #eaf0ff;
+    --page-muted: #c3cbe0;
+    --page-accent: #6b8cff;
+    --page-line: rgba(190, 207, 255, 0.16);
+    color: var(--page-ink);
+    background:
+        radial-gradient(ellipse at 12% 18%, rgba(48, 77, 172, 0.2), transparent 34rem),
+        radial-gradient(ellipse at 88% 55%, rgba(13, 105, 137, 0.12), transparent 32rem),
+        #070b28;
+}
+
+.index-pg #home,
+.index-pg #about,
+.index-pg #team,
+.index-pg #projects {
+    scroll-margin-top: 90px;
+}
+
+.index-pg .header {
+    transition: background-color 0.25s ease, box-shadow 0.25s ease, height 0.25s ease;
+}
+
+.index-pg .header.scrolled {
+    background-color: rgba(248, 250, 255, 0.92);
+    box-shadow: 0 8px 28px rgba(2, 8, 28, 0.12);
+    backdrop-filter: blur(14px);
+}
+
+.index-pg .nav-links {
+    gap: clamp(1rem, 2vw, 1.75rem);
+}
+
+.index-pg .nav-links a {
+    font-size: 0.98rem;
+}
+
+.index-pg .nav-pg:hover {
+    transform: none;
+}
+
+.index-pg .nav-pg a {
+    position: relative;
+    padding: 0.5rem 0;
+}
+
+.index-pg .nav-pg a::after {
+    position: absolute;
+    right: 0;
+    bottom: 0.15rem;
+    left: 0;
+    height: 2px;
+    content: "";
+    background: var(--page-accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.2s ease;
+}
+
+.index-pg .nav-pg a:hover::after,
+.index-pg .nav-pg a:focus-visible::after {
+    transform: scaleX(1);
+}
+
+.index-pg .nav-link-j,
+.index-pg .cta-button-2 {
+    background: linear-gradient(135deg, #3478f6, #2454c8);
+    box-shadow: 0 8px 22px rgba(37, 87, 224, 0.28);
+}
+
+.index-pg .nav-link-j {
+    padding: 0.8rem 1.4rem;
+    font-size: 1rem;
+}
+
+.index-pg .cta-button-2,
+.index-pg .cta-button-c,
+.index-pg .nav-link-j {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.index-pg .cta-button-2:hover,
+.index-pg .cta-button-c:hover,
+.index-pg .nav-link-j:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(37, 87, 224, 0.3);
+}
+
+.index-pg .hero-card {
+    overflow: hidden;
+    border: 1px solid var(--page-line);
+    background-image:
+        linear-gradient(115deg, rgba(5, 12, 38, 0.88), rgba(7, 37, 62, 0.68)),
+        url(images/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.28);
+}
+
+.index-pg .hero-content h2 {
+    letter-spacing: -0.035em;
+}
+
+.index-pg .hero-content p,
+.index-pg .about-content p {
+    color: var(--page-muted) !important;
+}
+
+.index-pg .hero-img {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 20px 46px rgba(0, 0, 0, 0.28);
+}
+
+.index-pg .about {
+    border-block: 1px solid var(--page-line);
+    background: linear-gradient(90deg, rgba(20, 34, 79, 0.18), rgba(7, 11, 40, 0.08));
+}
+
+.index-pg .about-content h2 {
+    letter-spacing: -0.035em;
+}
+
+.index-pg .about-content p {
+    font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+    line-height: 1.8;
+}
+
+.index-pg .img-content img {
+    border: 1px solid var(--page-line);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.24);
+}
+
+.index-pg .img-content img:hover {
+    transform: translateY(-3px);
+}
+
+.index-pg .team {
+    background: linear-gradient(180deg, rgba(21, 33, 75, 0.12), transparent 75%);
+}
+
+.index-pg .team-title {
+    margin-bottom: 2rem;
+    color: var(--page-ink);
+}
+
+.index-pg .wave-text span {
+    font-size: clamp(2.5rem, 5vw, 3.75rem);
+    animation: none;
+}
+
+.index-pg .team-member {
+    border: 1px solid rgba(204, 216, 255, 0.2);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.24);
+}
+
+.index-pg .team-member:hover {
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.34);
+}
+
+.index-pg .member-bio {
+    background: linear-gradient(155deg, rgba(39, 61, 151, 0.97), rgba(27, 35, 106, 0.98));
+}
+
+.index-pg .progress::before {
+    background: rgba(190, 207, 255, 0.24);
+}
+
+.index-pg .progress-bar {
+    background: var(--page-accent);
+}
+
+.index-pg .project-hero {
+    margin: 3rem 0;
+}
+
+.index-pg .project-hero .card {
+    border: 1px solid var(--page-line);
+    background-image:
+        linear-gradient(115deg, rgba(5, 12, 38, 0.78), rgba(7, 37, 62, 0.68)),
+        url(images/hero-bg.jpg);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.25);
+}
+
+.index-pg .project-header h2 {
+    letter-spacing: -0.03em;
+}
+
+.index-pg .project-header p {
+    color: var(--page-muted);
+}
+
+.index-pg .project-feature {
+    border: 1px solid rgba(190, 207, 255, 0.14);
+    background: rgba(10, 14, 53, 0.84);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.2);
+}
+
+.index-pg .project-feature p {
+    color: #d7def2;
+    line-height: 1.75;
+}
+
+.index-pg .project-logo img {
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+.index-pg .footer {
+    border-top: 1px solid var(--page-line);
+    background: #080d27;
+}
+
+.index-pg .ft-h3 {
+    border-bottom-color: var(--page-accent);
+}
+
+.index-pg .footer-bottom {
+    border-top: 1px solid var(--page-line);
+}
+
+.index-pg a:focus-visible,
+.index-pg button:focus-visible {
+    outline: 3px solid var(--page-accent);
+    outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+    .index-pg .nav-links {
+        border: 1px solid var(--page-line);
+    }
+
+    .index-pg .hero-card {
+        background-position: center;
+    }
+
+    .index-pg .team-title {
+        margin-bottom: 1.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .index-pg .img-content img:hover {
+        transform: none;
+    }
+}
