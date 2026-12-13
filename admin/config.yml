@@ -2,7 +2,7 @@
 
 backend:
   name: github
-  repo: Cabrosle/Enactus-web-idea2
+  repo: Cabrolse/Enactus-web-idea2
   branch: main
   auth_type: additions
   base_url: https://sveltia-cms-additions.lorbac-erdna.workers.dev
