@@ -248,44 +248,48 @@
                     </p>
                 </div>
                 <div class="project-feature animate-on-scroll">
+                    <section id="projects-list">
+                        <div class="project-intro">
 
-                    <div class="project-intro">
-                        <h3>BiaBox</h3>
-                        <p>
-                            Biabox is an
-                            initiative
-                            from
-                            Enactus
-                            TU Dublin that
-                            tackles food waste by redistributing surplus food directly to households in the
-                            community.
-                            We
-                            collect ingredients that would otherwise be discarded and ensure they are put to
-                            meaningful
-                            use,
-                            reducing unnecessary emissions and supporting a more circular food system.
+                            <h3>BiaBox</h3>
+                            <p>
+                                Biabox is an
+                                initiative
+                                from
+                                Enactus
+                                TU Dublin that
+                                tackles food waste by redistributing surplus food directly to households in the
+                                community.
+                                We
+                                collect ingredients that would otherwise be discarded and ensure they are put to
+                                meaningful
+                                use,
+                                reducing unnecessary emissions and supporting a more circular food system.
+                                <br><br>
+
+                            </p>
+
+                        </div>
+
+                        <div class="project-logo">
+                            <img src="images/biabox_logo.jpg" alt="Social Entrepreneurship Pitch">
+                        </div>
+                        <p class="project-details">Our model makes climate action simple. By providing an easy,
+                            convenient
+                            way
+                            for students,
+                            partners, families, and volunteers to have an impact, Biabox turns everyday surplus into
+                            measurable environmental impact. Every box delivered prevents waste, cuts carbon output, and
+                            shows how small, consistent actions can contribute to addressing climate change.
                             <br><br>
-
+                            Biabox is built on practical sustainability. Our team focuses on efficient transport routes,
+                            low‑waste packing methods, and responsible resource use at every stage. Through
+                            collaboration
+                            with TU Dublin volunteers and local partners, we demonstrate that climate‑positive change
+                            doesn’t need to be complicated — it can be part of everyday community effort.
                         </p>
+                    </section>
 
-                    </div>
-
-                    <div class="project-logo">
-                        <img src="images/biabox_logo.jpg" alt="Social Entrepreneurship Pitch">
-                    </div>
-                    <p class="project-details">Our model makes climate action simple. By providing an easy, convenient
-                        way
-                        for students,
-                        partners, families, and volunteers to have an impact, Biabox turns everyday surplus into
-                        measurable environmental impact. Every box delivered prevents waste, cuts carbon output, and
-                        shows how small, consistent actions can contribute to addressing climate change.
-                        <br><br>
-                        Biabox is built on practical sustainability. Our team focuses on efficient transport routes,
-                        low‑waste packing methods, and responsible resource use at every stage. Through
-                        collaboration
-                        with TU Dublin volunteers and local partners, we demonstrate that climate‑positive change
-                        doesn’t need to be complicated — it can be part of everyday community effort.
-                    </p>
 
 
                 </div>
@@ -349,6 +353,25 @@
     </footer>
 
     <script src="script.js" defer></script>
+    <script>
+        fetch("data/projects.json")
+            .then(response => response.json())
+            .then(data => {
+                const container = document.getElementById("projects-list");
+                data.projects.forEach(project => {
+                    const card = document.createElement("div");
+                    card.className = "project-card";
+                    card.innderHTML = `
+                        ${project.image - logo ? `<img src="${project.image - logo}" alt="${project.title}">` : ""}
+                        ${project.image2 ? `<img src="${project.image2}">` : ""}
+                        <h3>${project.title}</h3>
+                        <p>${project.description}</p>
+                        ${project.link ? `<a href="${project.link}">View project</a>` : ""}
+                        `;
+                    container.appendChild(card);
+                })
+            })
+    </script>
 </body>
 
 </html>
