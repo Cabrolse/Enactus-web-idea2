@@ -11,13 +11,21 @@ media_folder: images
 public_folder: /images
 
 collections:
-  - name: "posts"
-    label: "Posts"
-    label_singular: "Post"
-    folder: "posts"
-    create: true
-    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    fields:
-      - { label: "Title", name: "title", widget: "string" }
-      - { label: "Date", name: "date", widget: "datetime", type: "date" }
-      - { label: "Body", name: "body", widget: "markdown" }
+  - name: "projects"
+    label: "Projects"
+    files:
+      - name: "projects"
+        label: "Projects"
+        file: "data/projects.json"
+        format: "json"
+        fields:
+          - name: "projects"
+            label: "Projects"
+            widget: "list"
+            label_singular: "Project"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Image-logo", name: "image-logo", widget: "image" required: false }
+              - { label: "Image2", name: "image2", widget: "image" required: false }
+              - { label: "description", name: "description", widget: "string"}
+              - { label: "Link", name: "link", weidget: "string", required: false}
