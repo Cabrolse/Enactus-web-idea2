@@ -1,13 +1,6 @@
 {
   "projects": [
     {
-      "title": "Test project",
-      "image-logo": "",
-      "image2": "",
-      "description": "this is a test poroject bla blah blah lorem ipsum dum",
-      "link": ""
-    },
-    {
       "title": "BiaBox",
       "image-logo": "/images/biabox_logo.jpg",
       "image2": "",
