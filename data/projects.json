@@ -3,7 +3,7 @@
     {
       "title": "BiaBox",
       "imagelogo": "/images/biabox_logo.jpg",
-      "image2": "",
+      "image2": "/images/Bohdan_Yeriemienko.jpeg",
       "description": "Biabox is an initiative from Enactus TU Dublin that tackles food waste by redistributing surplus food directly to households in the community. We collect ingredients that would otherwise be discarded and ensure they are put to meaningful use, reducing unnecessary emissions and supporting a more circular food system. Our model makes climate action simple. By providing an easy, convenient way for students, partners, families, and volunteers to have an impact, Biabox turns everyday surplus into measurable environmental impact. Every box delivered prevents waste, cuts carbon output, and shows how small, consistent actions can contribute to addressing climate change.  Biabox is built on practical sustainability. Our team focuses on efficient transport routes, low‑waste packing methods, and responsible resource use at every stage. Through collaboration with TU Dublin volunteers and local partners, we demonstrate that climate‑positive change doesn’t need to be complicated — it can be part of everyday community effort.",
       "link": "https://biaboxtud.vercel.app/",
       "image-logo": "/images/biabox_logo.jpg"
