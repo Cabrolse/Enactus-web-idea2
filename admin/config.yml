@@ -44,3 +44,26 @@ collections:
                   widget: "string",
                   required: false,
                 }
+
+  - name: "team"
+    label: "Team"
+    files:
+      - name: "team"
+        label: "Team"
+        file: "data/team.json"
+        format: "json"
+        fields:
+          - name: "members"
+            label: "Team Members"
+            widget: "list"
+            label_singular: "Member"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - {
+                  label: "Role",
+                  name: "role",
+                  widget: "string",
+                  required false,
+                }
+              - { label: "Photo", name: "photo", widget: "image" }
+              - { label: "Bio", name: "bio", widget: "text" }
