@@ -265,6 +265,7 @@
                 })
             })
     </script>
+    <!--Team section-->
     <script>
         //load team data file
         fetch("data/team.json")
@@ -274,14 +275,14 @@
             .then(data => {
                 //assign empty team grid in the html so we know where to put
                 //the cards
-                const grid = doucment.getElementById("track");
+                const grid = document.getElementById("track");
 
                 //go through each member
                 data.members.forEach(member => {
                     //create empty box for member 
                     const card = document.createElement("div");
                     //give box "card" class names
-                    card.className = "team-member animate-on-scroll";
+                    card.className = "team-member";
 
                     //enter members details into box with html
                     card.innerHTML = `
@@ -289,7 +290,7 @@
                         ${member.photo ? `<img src="${member.photo}" alt="${member.name}">` : ""}
                         <div class ="member-info">
                             <!--Name and Role-->
-                            <h3 class="animate-on-scroll member-name">${member.name}</h3>
+                            <h3 class="member-name">${member.name}</h3>
                             <p class="member-role">${member.role || ""}</p>
                         </div>
                         <!-- Description which is hidden -->
@@ -305,6 +306,8 @@
                     //add card into team grid on team section page
                     grid.appendChild(card);
                 });
+                //alert the page to recalculate the scroll bar
+                window.dispatchEvent(new Event("resize"));
             });
     </script>
 </body>
