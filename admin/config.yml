@@ -63,7 +63,7 @@ collections:
                   label: "Role",
                   name: "role",
                   widget: "string",
-                  required false,
+                  required: false,
                 }
               - { label: "Photo", name: "photo", widget: "image" }
               - { label: "Bio", name: "bio", widget: "text" }

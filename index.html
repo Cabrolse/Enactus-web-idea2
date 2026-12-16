@@ -266,8 +266,46 @@
             })
     </script>
     <script>
+        //load team data file
         fetch("data/team.json")
+            //convert file content from text into JS object
             .then(response => response.json())
+            //when data is ready, build the team cards
+            .then(data => {
+                //assign empty team grid in the html so we know where to put
+                //the cards
+                const grid = doucment.getElementById("track");
+
+                //go through each member
+                data.members.forEach(member => {
+                    //create empty box for member 
+                    const card = document.createElement("div");
+                    //give box "card" class names
+                    card.className = "team-member animate-on-scroll";
+
+                    //enter members details into box with html
+                    card.innerHTML = `
+                        <!-- show photo only if admin inputted one -->
+                        ${member.photo ? `<img src="${member.photo}" alt="${member.name}">` : ""}
+                        <div class ="member-info">
+                            <!--Name and Role-->
+                            <h3 class="animate-on-scroll member-name">${member.name}</h3>
+                            <p class="member-role">${member.role || ""}</p>
+                        </div>
+                        <!-- Description which is hidden -->
+                        <div class="member-bio">
+                            <div>
+                                <h3>${member.name}</h3>
+                                <div class="role">${member.role || ""}</div>
+                        </div>
+                        <p>${member.bio}</p>
+                    </div>
+                    
+                    `;
+                    //add card into team grid on team section page
+                    grid.appendChild(card);
+                });
+            });
     </script>
 </body>
 
