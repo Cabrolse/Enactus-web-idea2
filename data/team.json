@@ -1,3 +1,34 @@
 {
-    "members": []
+  "members": [
+    {
+      "name": "Samue Oni",
+      "role": "🪑 Chairperson",
+      "photo": "/images/Samuel_Oni.jpeg",
+      "bio": "I'm Samuel Oni, a 3rd-year Computing student and current Chairperson of Enactus TU Dublin.\n\nI joined Enactus in my second year of Uni and was part of the presentation team that won the right to represent the UK and Ireland internationally.\n\nMy hobbies are reading, writing and playing games/sports.\nA fun fact about me is that I cannot remember someone's name to save my life."
+    },
+    {
+      "name": "Jai Depuru",
+      "role": "📋 Secretary",
+      "photo": "/images/Jai_Depuru.jpeg",
+      "bio": "I’m Jai Depuru, a third year Computing student and the Secretary of Enactus TU Dublin.\n\nI joined Enactus this year, and I’m genuinely excited to learn, grow, and contribute alongside the team. I love helping our group represent the UK and Ireland on an international stage.\n\nMy hobbies include reading, learning new languages, and playing games and sports.\n\nA fun fact about me is that I’m actively involved in social impact work within the tech industry."
+    },
+    {
+      "name": "Frantisek Kadlec",
+      "role": "",
+      "photo": "/images/Frantisek_Kadlec.jpeg",
+      "bio": "I'm Frantisek Kadlec, a mechatronic engineering student at TU Dublin.\n\nI'm a granny's favourite, energetic and bold, and my hobbies are dancing and running.\n\nI love the Enactus society because it lets me travel around with awesome people.\n\nA fun fact about me: I can split an apple with my bare hands."
+    },
+    {
+      "name": "Bohdan Yeriemienko",
+      "role": "",
+      "photo": "/images/Bohdan_Yeriemienko.jpeg",
+      "bio": "I’m Bohdan Yeriemienko, a final-year Computer Science student at TU Dublin and the co-founder of BiaBox.\n\nAn active member of Enactus from my first year and a proud finalist of Enactus UK and Ireland competition\n\nI like Enactus because it brings together people who want to turn ideas into real projects and create a positive impact in their communities. 3 words that describe you: Curious, ambitious, proactive.\n\nmy hobbies are chess, travelling, badminton and football.\n\nFun fact about me, I am very competitive at board games 😄."
+    },
+    {
+      "name": "David Omozpkpia",
+      "role": "",
+      "photo": "/images/WhatsApp Image 2026-10-29 at 14.10.04.jpeg",
+      "bio": "Why I love Enactus Society? I love meeting amazing people, travelling, and working together to make a positive impact in the community.\n\nThree words that describe Myself: Ambitious, Authentic, and Adventurousness.\n\nMy hobbies/interests: Reading, going to the gym, running, dancing, Drawing, Helping others when I can and self-improvement.\n\nFun fact!: I’m always looking for ways to improve myself, whether that’s physically, mentally, or by learning something new! And I have a world record on NASCAR heat 4."
+    }
+  ]
 }
