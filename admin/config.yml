@@ -67,3 +67,18 @@ collections:
                 }
               - { label: "Photo", name: "photo", widget: "image" }
               - { label: "Bio", name: "bio", widget: "text" }
+
+  - name: "settings"
+    label: "Homepage Settings"
+    files:
+      - name: "homepage"
+        label: "Homepage"
+        file: "data/site.json"
+        format: "json"
+        fields:
+          - {
+              label: "Hero Image ",
+              name: "heroImage",
+              widget: "image",
+              required: false,
+            }

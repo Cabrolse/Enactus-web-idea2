@@ -62,7 +62,8 @@
                         style="color: var(--social-blue);"></i></a>
             </div>
             <div>
-                <img class="hero-img animate-on-scroll" src="images/enactus-hero.jpeg" alt="photo of enactus comottee">
+                <img id="hero-img" class="hero-img animate-on-scroll" src="images/enactus-hero.jpeg"
+                    alt="photo of enactus comottee">
             </div>
         </div>
 
@@ -186,6 +187,17 @@
     </footer>
 
     <script src="script.js" defer></script>
+    <script>
+        //load homepage settings file
+        fetch("data/site.json")
+            .then(response => response.json())
+            .then(settings => {
+                //change hero image if client has picked one
+                if (settings.heroImage) {
+                    document.getElementById("hero-img").src = settings.heroImage;
+                }
+            });
+    </script>
     <!-- project section -->
     <script>
         fetch("data/projects.json")
