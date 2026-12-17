@@ -76,9 +76,7 @@ collections:
         file: "data/site.json"
         format: "json"
         fields:
-          - {
-              label: "Hero Image ",
-              name: "heroImage",
-              widget: "image",
-              required: false,
-            }
+          - { label: "Hero Image ", name: "heroImage", widget: "image" }
+          - { label: "About Image 1", name: "aboutImage1", widget: "image" }
+          - { label: "About Image 2", name: "aboutImage2", widget: "image" }
+          - { label: "About Image 3", name: "aboutImage3", widget: "image" }
