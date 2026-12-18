@@ -6,6 +6,11 @@ const contactForm_inputs = document.querySelectorAll('.contact-form input[type="
 const progress = document.getElementById('progress');
 const bar = document.getElementById('bar');
 const track = document.getElementById('track');
+const copyrightYear = document.getElementById('copyright-year');
+
+if (copyrightYear) {
+    copyrightYear.textContent = new Date().getFullYear();
+}
 
     // Mobile menu toggle
 if (hamburger && navLinks) {
